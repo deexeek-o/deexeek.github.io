@@ -1,14 +1,68 @@
-<!DOCTYPE html>
-<html>
-
+<!doctype html>
+<html lang="ru">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>DeeXeek Official</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Официальный персональный сайт DeeXeek и каталог проектов.">
+  <title>DeeXeek Official — Home</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
 </head>
-
 <body>
-    <p>Hello</p>
-</body>
+  <div class="site-shell">
+    <header class="site-header">
+      <a class="brand" href="index.html">DeeXeek <span>Official</span></a>
+      <p class="tagline">PERSONAL WEBSITE · EST. 2026</p>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
+        <span aria-hidden="true">☰</span> Menu
+      </button>
+    </header>
 
+    <div class="layout">
+      <aside class="sidebar">
+        <nav class="navigation" id="primary-nav" aria-label="Основная навигация">
+          <p class="nav-heading">NAVIGATION</p>
+          <a class="nav-link active" aria-current="page" href="index.html">⌂ Home</a>
+          <a class="nav-link" href="projects.html">▤ Projects</a>
+          <a class="nav-link" href="about.html">☺ About</a>
+          <a class="nav-link" href="contacts.html">✉ Contacts</a>
+        </nav>
+        <section class="side-box">
+          <h2>STATUS</h2>
+          <p><span class="status-dot"></span> Website online</p>
+          <p class="small-note">Thanks for visiting!</p>
+        </section>
+        <section class="side-box">
+          <h2>QUICK INFO</h2>
+          <p>Welcome to my corner of the Internet.</p>
+        </section>
+      </aside>
+
+      <main class="content">
+        <div class="breadcrumb">Home / Welcome</div>
+        <h1>Welcome to my website!</h1>
+        <p class="lead">Привет! Ты находишься на официальном сайте <strong>DeeXeek</strong>.</p>
+        <p>Это мой сайт, где я собираю свои проекты, эксперименты и полезные ссылки.</p>
+
+        <hr>
+        <h2>★ WHAT'S HERE?</h2>
+        <div class="directory-list">
+          <a href="projects.html"><span>📁</span><strong>My Projects</strong><small>Каталог моих проектов</small></a>
+          <a href="about.html"><span>📄</span><strong>About Me</strong><small>Информация обо мне</small></a>
+          <a href="contacts.html"><span>✉</span><strong>Contacts</strong><small>Где меня найти</small></a>
+        </div>
+
+        <div class="notice">
+          <strong>NOTICE:</strong> Сайт находится в разработке. Некоторые разделы пока могут быть заполнены не полностью.
+        </div>
+        <p class="center small-note">Best viewed with curiosity and a little nostalgia.</p>
+      </main>
+    </div>
+
+    <footer class="site-footer">
+      <p>© 2026 DeeXeek Official</p>
+      <p>Made with HTML, CSS &amp; JavaScript · Hosted on GitHub Pages</p>
+    </footer>
+  </div>
+</body>
 </html>
